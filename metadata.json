@@ -1,0 +1,6 @@
+{
+  "name": "Peluchepedia",
+  "description": "Catálogo universal de peluches con disponibilidad en tiendas de Barcelona y el mundo, más grupos de amigo invisible con chat y sorteos en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
